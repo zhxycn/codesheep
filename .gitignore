@@ -1,0 +1,27 @@
+# Maven / build output
+/target/
+/out/
+*.class
+
+# Runtime / generated output
+/data/
+/output/
+
+# Local bootstrap and source-download caches
+/.tools/
+/.vendor/
+
+# IDE / OS metadata
+/.idea/
+/.vscode/
+/.settings/
+.classpath
+.project
+*.iml
+.DS_Store
+Thumbs.db
+
+# JVM crash and diagnostic logs
+*.log
+hs_err_pid*.log
+replay_pid*.log
